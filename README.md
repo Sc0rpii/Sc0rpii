@@ -6,7 +6,7 @@ Lavoro dall'Italia e studio Informatica all'Università di Palermo.
 
 > **EN** — I'm a freelance web developer based in Italy. I build responsive landing pages and business websites, and redesign existing ones. The Italian market comes first; I'm open to international projects.
 
-**[Portfolio](https://mirkofreschi.com/it)** · **[Servizi](https://mirkofreschi.com/it/services)** · **[LinkedIn](https://www.linkedin.com/in/mirko-freschi-1b292b286/)** · **[Email](mailto:mirkofreschi.dev@gmail.com)**
+**[Portfolio](https://mirkofreschi.com/it)** · **[Servizi](https://mirkofreschi.com/it/services)** · **[LinkedIn](https://www.linkedin.com/in/mirkofreschi/)** · **[Email](mailto:mirkofreschi.dev@gmail.com)**
 
 ## Competenze
 
